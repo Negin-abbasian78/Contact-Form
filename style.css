@@ -1,0 +1,148 @@
+@import url(/Karla-Medium.ttf);
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(148 38% 91%);
+  font-family: "Karla-Medium", sans-serif;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  padding: 0rem 3rem 2rem 3rem;
+  margin-top: 2rem;
+  border-radius: 1rem;
+}
+
+/*------start first & last name------*/
+
+.content-first {
+  display: flex;
+  gap: 0.7rem;
+}
+.content-first__name,
+.content-last__name {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.content-input__name,
+.content-input__last {
+  height: 2rem;
+  width: 12rem;
+  border-radius: 0.3rem;
+  border: 1px solid #bdb7b7;
+}
+.content-text__name,
+.content-text__last {
+  color: #3a3838;
+  font-size: 0.7rem;
+}
+/* -----finish first & last name ------ */
+
+/*------start style email address------*/
+
+.content-email {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+/*-----finish style email address-----*/
+
+/*------start style query & support-----*/
+.content-title__query {
+  color: #3a3838;
+  font-size: 0.7rem;
+}
+.content-input__email {
+  height: 2rem;
+  border-radius: 0.3rem;
+  border: 1px solid #bdb7b7;
+}
+.content-third {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.content-text__query,
+.content-text__support {
+  color: #3a3838;
+  font-size: 0.7rem;
+}
+.content-input__query,
+.content-input__support {
+  margin-bottom: 0.2rem;
+}
+.content-select {
+  display: flex;
+  gap: 0.7rem;
+}
+.content-general,
+.content-support {
+  height: 2rem;
+  width: 12rem;
+  display: flex;
+  align-items: center;
+  border: 1px solid #bdb7b7;
+  border-radius: 0.3rem;
+  padding-left: 1.5rem;
+  gap: 0.3rem;
+}
+
+/*------finish style query & support-----*/
+
+/*------- start style message-------*/
+.content-message {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.content-text__message {
+  color: #3a3838;
+  font-size: 0.7rem;
+}
+
+.content-input__message {
+  padding-bottom: 5rem;
+  border-radius: 0.5rem;
+  border: 1px solid #bdb7b7;
+}
+/*-------finish style message-------*/
+
+/* ------start style check box------*/
+.content-text__checkbox {
+  color: #3a3838;
+  font-size: 0.7rem;
+}
+/*-------finish style check box--------*/
+
+/*----------- start style btn-----------*/
+.content-btn__submit {
+  width: 100%;
+  height: 2rem;
+  border: none;
+  border-radius: 0.3rem;
+  background-color: #0c7d69;
+}
+.content-text__btn {
+  color: white;
+  text-decoration: none;
+}
+/*----------- finish style btn--------*/
+input.error {
+  border: 2px solid red;
+}
+input.fine {
+  border: 2px solid green;
+}

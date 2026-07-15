@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact form</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="content">
+        <form class="form" action="">
+          <h1 class="header-content">Contact Us</h1>
+          <!-- /*------start first & last name------*/ -->
+          <div class="content-first">
+            <div class="content-first__name">
+              <span class="content-text__name">First Name *</span>
+              <input class="content-input__name" type="text" />
+              <small class="err-msg"></small>
+            </div>
+            <div class="content-last__name">
+              <span class="content-text__last">Last Name *</span>
+              <input class="content-input__last" type="text" />
+              <small class="err-msg"></small>
+            </div>
+          </div>
+          <!-- /* -----finish first & last name ------*/ -->
+
+          <!-- /*------start style email address------*/ -->
+          <div class="content-email">
+            <span class="content-text__query">Email Address *</span>
+            <input class="content-input__email" type="email" />
+            <small class="err-msg"></small>
+          </div>
+          <!-- /*-----finish style email address-----*/ -->
+
+          <!-- /*------start style query & support-----*/ -->
+          <div class="content-third">
+            <span class="content-title__query">Query Type *</span>
+            <div class="content-select">
+              <div class="content-general">
+                <input class="content-input__query" type="radio" />
+                <span class="content-text__query">General Equery</span>
+              </div>
+              <div class="content-support">
+                <input class="content-input__support" type="radio" />
+                <span class="content-text__support">Support Request</span>
+              </div>
+            </div>
+          </div>
+          <!-- /*------finish style query & support-----*/ -->
+
+          <!---- /*------- start style message-------*/ ----->
+          <div class="content-message">
+            <span class="content-text__message">Message *</span>
+            <input class="content-input__message" type="text" />
+            <small class="err-msg"></small>
+          </div>
+          <!---- /*-------finish style message-------*/ ---->
+
+          <!---- /* ------start style check box------*/ ---->
+          <div class="content-check">
+            <input class="content-input__checkbox" type="checkbox" />
+            <span class="content-text__checkbox"
+              >I consent to being contacted by the team</span
+            >
+          </div>
+          <!---- /*-------finish style check box--------*/ ----->
+
+          <!----- /*----------- start style btn-----------*/--- -->
+          <div class="content-btn">
+            <button class="content-btn__submit">
+              <a class="content-text__btn" href="#">Submit</a>
+            </button>
+          </div>
+          <!------ /*----------- finish style btn--------*/------>
+        </form>
+      </div>
+    </div>
+    <script src="/script.js" defer></script>
+  </body>
+</html>
